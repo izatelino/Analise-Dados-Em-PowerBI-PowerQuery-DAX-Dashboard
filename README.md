@@ -2,8 +2,6 @@
 
 Dashboard interativo de vendas feito em Power BI, com fundo e identidade visual desenhados sob medida. Em uma única tela, o painel mostra a receita, o volume de vendas e o desempenho por mês, categoria, produto, estado e dia da semana.
 
-![Dashboard](Downloads/Imagem_powerbi_analisedados_12-26.jpg)
-
 > Projeto pessoal de estudo. Os dados são fictícios.
 
 ## Objetivo
